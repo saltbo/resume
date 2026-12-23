@@ -47,7 +47,7 @@ importers:
         version: 0.0.3
       handlebars:
         specifier: ^4.7.6
-        version: 4.7.9
+        version: 4.7.10
       handlebars-wax:
         specifier: ^6.1.0
         version: 6.1.0
@@ -1865,8 +1865,8 @@ packages:
     engines: {node: '>=0.4.7'}
     hasBin: true
 
-  handlebars@4.7.9:
-    resolution: {integrity: sha512-4E71E0rpOaQuJR2A3xDZ+GM1HyWYv1clR58tC8emQNeQe3RH7MAzSbat+V0wG78LQBo6m6bzSG/L4pBuCsgnUQ==}
+  handlebars@4.7.10:
+    resolution: {integrity: sha512-P5VJMVM7qgBn6vjXMw8WG9uVI+ncf2pi72j4de4yz5ZULLj2RGqLYaKOYGsgyrViQ0tePOVlN1tDCCXXtFqXKg==}
     engines: {node: '>=0.4.7'}
     hasBin: true
 
@@ -3867,10 +3867,13 @@ packages:
     resolution: {integrity: sha512-xZBhBJsMtGqb+aKcwKgaT+BtuFums9VynX2JRvXJGTx5UfZzN12rk5r4nVdhXYvRw+hE7yiYxVrOqJZaK2+Txg==}
     engines: {node: '>= 16'}
     peerDependencies:
+      css-to-react-native: '>= 3.2.0'
       react: '>= 16.8.0'
       react-dom: '>= 16.8.0'
       react-native: '>= 0.68.0'
     peerDependenciesMeta:
+      css-to-react-native:
+        optional: true
       react-dom:
         optional: true
       react-native:
@@ -6484,7 +6487,7 @@ snapshots:
     optionalDependencies:
       uglify-js: 2.3.6
 
-  handlebars@4.7.9:
+  handlebars@4.7.10:
     dependencies:
       minimist: 1.2.8
       neo-async: 2.6.2
@@ -7370,7 +7373,7 @@ snapshots:
   jsonresume-theme-caffeine@1.2.3:
     dependencies:
       address-format: 0.0.3
-      handlebars: 4.7.9
+      handlebars: 4.7.10
       handlebars-wax: 4.0.4
       moment: 2.30.1
       swag: 0.7.0
@@ -7378,7 +7381,7 @@ snapshots:
   jsonresume-theme-cora@0.1.1:
     dependencies:
       dateformat: 3.0.3
-      handlebars: 4.7.9
+      handlebars: 4.7.10
       lodash: 4.18.1
       npm: 6.14.18
       resume-schema: 0.0.18
@@ -7387,7 +7390,7 @@ snapshots:
   jsonresume-theme-elegant@1.16.1:
     dependencies:
       gravatar: 1.8.2
-      handlebars: 4.7.9
+      handlebars: 4.7.10
       jsonresume-themeutils: 1.4.3
       markdown-it: 6.1.1
       markdown-it-abbr: 1.0.4
@@ -7410,7 +7413,7 @@ snapshots:
   jsonresume-theme-macchiato@1.1.0:
     dependencies:
       address-format: 0.0.3
-      handlebars: 4.7.9
+      handlebars: 4.7.10
       handlebars-wax: 6.1.0
       moment: 2.30.1
 
@@ -7425,7 +7428,7 @@ snapshots:
 
   jsonresume-theme-standard-resume@2.1.0(supports-color@7.2.0):
     dependencies:
-      handlebars: 4.7.9
+      handlebars: 4.7.10
       helper-date: 1.0.1(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
